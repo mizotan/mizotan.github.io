@@ -1,0 +1,32 @@
+# BONSAI PROJECT（盆栽企画）
+
+> 「日本より AI をこめて」をテーマに、独創的な Android アプリおよび Web ミニアプリを制作・発信する日本の個人クリエイティブスタジオ。基本無料＋買い切り（サブスクリプションなし）・アカウント登録不要・オフライン重視の設計を特徴とします。
+
+## Studio Profile
+- Name: BONSAI PROJECT（盆栽企画）
+- Official Portal: https://mizotan.github.io/bonsaiproject/
+- X (Twitter): https://x.com/robobonsai
+- GitHub: https://github.com/mizotan
+- Contact: bonsai.project.2026@gmail.com
+- Platform: Android (Google Play) & Web
+- Pricing Model: 基本無料（広告あり）＋1回限りの買い切り課金で広告非表示・全機能解放（サブスクリプションなし）。一部完全無料・広告なしアプリあり。
+- Early Access (Closed Test): Google グループ（https://groups.google.com/g/bonsaiproject2026/）へ参加後、各アプリの Google Play テスター登録ページから入手可能。
+
+## Android Apps
+- [86400 Chronos](https://mizotan.github.io/86400/): 1日86,400秒を1本の砂時計に凝縮する24時間デスククロック。3D体積保存描写、7つの質感（Cosmos / Mercury / Aqua / Nixie / Astrolabe / Flow / Plain）、4種のガラス造形、8種の空間背景、自由レイアウト、砂時計タイマー、OLED配慮、オフライン対応。
+- [Ghost Search Camera（ゴーストサーチカメラ）](https://mizotan.github.io/ghostsearchcamera/): カメラ越しに霊的存在を探索・撮影できるエンターテインメント・ホラーカメラアプリ。九字切りギミックや演出を搭載。
+- [Halloween lucky draw（ハロウィン ラッキー ドロー）](https://mizotan.github.io/halloweenluckydraw/): 扉を開けて運試しするハロウィンテーマのパーティー・くじ引きアプリ。9言語対応。
+- [Daphne ~ Flowers Human（ダフネ ～花人）](https://mizotan.github.io/daphne/): 顔認識と花々の演出・ロココ調フレームを組み合わせたボタニカル・ポートレートカメラアプリ。オフライン動作対応。
+- [Pi-po Ver.98（ピポ！バージョン98）](https://mizotan.github.io/pipo98/): PC-9801風の起動音「ピポ！」やレトロサウンド・フロッピー演出を楽しめるノスタルジー系サウンドアプリ。MP3書き出し対応。
+- [City Pop Tune（シティポップ チューン）](https://mizotan.github.io/citypoptune/): 80年代ラジカセ風UIでシティポップ風トラックを自動生成・再生・MP3書き出しできる音楽ジェネレーターアプリ。
+- [OMP（Onomatopoeia Station / オノマトペ辞典）](https://mizotan.github.io/omp/): 600語以上の日本語オノマトペを駅名標風UIで検索・探索できる辞典アプリ。
+- [妖怪百物語 百鬼夜行](https://mizotan.github.io/youkai100/): 日本の妖怪を収録・閲覧できる妖怪図鑑・読み物アプリ。
+- [TDM（タダノメモナリ）](https://mizotan.github.io/tdm/): 広告なし・シンプル動作に特化した軽量メモアプリ。ダークモード・自動バックアップ対応。
+
+## Web Mini-Apps
+- [第四十八号 / 出身県を当てたい（48go）](https://mizotan.github.io/48go/): 地名や統計クイズを使わず日常感覚の質問から出身都道府県を推理するWeb診断ミニアプリ。
+
+## Legal & Policies
+- [Privacy Policy（プライバシーポリシー）](https://mizotan.github.io/privacypolicy/): 全アプリ共通のプライバシーポリシー（多言語対応）。
+- [Terms of Service（利用規約）](https://mizotan.github.io/terms/): 全アプリ共通の利用規約（多言語対応）。
+- [Offline Notice](https://mizotan.github.io/offline/): オフライン動作およびローカル保存に関する案内。
